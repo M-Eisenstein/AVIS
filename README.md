@@ -96,6 +96,45 @@ V1 was a successful atempt but it also showed us a lot about what we need to cha
 - Improve accuracy
 - Add camera and VR compatibility
 
+## Parts List
+ 
+| Part | Quantity |
+|---|---|
+| Stepper motors with gearboxes | 5 |
+| DM320T stepper drivers | 5 |
+| Arduino boards | 3 |
+| Potentiometers | — |
+| GX16 4-pin cables | 5 |
+| Jumper wires | — |
+| Motor power supplies | Separate units |
+| 3D-printed parts | ~2kgs |
+
+
+
+
+
+
+
+
+## Challenges and Lessons Learned
+
+- **Simulation is not perfect.** What we simulated in sandboxes and online was not perfect. Online is a tool but testing is still needed.
+- **Componects limitation.** Ardionos are just too slow. We split the work across three boards. Origanal Nema 17s were too weak.
+- **Power must be sized and caculated for motors.** One supply was not for motors.
+- **Mechanics limit precision.** Working motors and code still are not perfect becase of flex, play in gears, and plastic conections.
+
+
+
+## Future Development – V2
+ 
+V2 is coming. V2 will be a lighter and more rigid arm, better gear system, more accurate movement, master-slave control archetype, and be VR compatible.
+
+## Credits and References
+ 
+- **Gearbox design:** V1's gearbox is not made by us; It is [this design on Thingiverse (thing:6172112)](https://www.thingiverse.com/thing:6172112) by **miyashimon**.
+- **da Vinci** is a trademark of Intuitive Surgical.
+ 
+
 
 
 
