@@ -145,7 +145,8 @@ V2 is coming. V2 will be a lighter and more rigid arm, better gear system, more 
 
 
 **Disclaimer:**
-<sub><strong>About the files:</strong> Project files are linked and code files, but everything may not be perfect. Only one general code file is provided, and some parts may not be exact, as many files have been tweaked repeatedly and the project was developed across many devices. V2 will be fully documented.</sub>
+
+<sub> Our project files are linked and code files, but everything may not be perfect. Only one general code file is provided, and some parts may not be exact, as many files have been tweaked repeatedly and the project was developed across many devices. V2 will be fully documented.</sub>
  
 
 
