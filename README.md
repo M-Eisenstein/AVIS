@@ -108,6 +108,8 @@ V1 was a successful atempt but it also showed us a lot about what we need to cha
 | Jumper wires | — |
 | Motor power supplies | Separate units |
 | 3D-printed parts | ~2kgs |
+| Servos | 4 |
+| da Vinci Tools | Separate units |
 
 
 ## Design, Electronics, Wiring, Code
