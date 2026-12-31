@@ -110,13 +110,19 @@ V1 was a successful atempt but it also showed us a lot about what we need to cha
 | 3D-printed parts | ~2kgs |
 
 
+## Design, Electronics, Wiring, Code
+ 
+The arm is entirely 3D-printed and designed by us. Its gearboxe is not our design; it is a Thingiverse design, credited below. Total weight, gear issues, and joint stiffness were the main mechanical issues.
+
+Three Arduino boards split the control of five stepper motors as well as the surgical tool. The wiring box holds the driver wiring and power in one place kepping it neat and GX16 4-pin connectors conect the drivers to the arm.
+ 
+The control code translates inputs into motor movement:
+- Individual mapping for each motor
+- Coordination of motors across the system
+- A custom coded PID controller to make smooth movements 
 
 
-
-
-
-
-## Challenges and Lessons Learned
+## Challenges Faced and Lessons Learned
 
 - **Simulation is not perfect.** What we simulated in sandboxes and online was not perfect. Online is a tool but testing is still needed.
 - **Componects limitation.** Ardionos are just too slow. We split the work across three boards. Origanal Nema 17s were too weak.
