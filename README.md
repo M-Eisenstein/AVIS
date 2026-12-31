@@ -137,15 +137,15 @@ The control code translates inputs into motor movement:
  
 V2 is coming. V2 will be a lighter and more rigid arm, better gear system, more accurate movement, master-slave control archetype, and be VR compatible.
 
-
-
-<sub><strong>About the files:</strong> Project files are linked and code files, but everything may not be perfect. Only one general code file is provided, and some parts may not be exact, as many files have been tweaked repeatedly and the project was developed across many devices. V2 will be fully documented.</sub>
-
-
 ## Credits and References
  
 - **Gearbox design:** V1's gearbox is not made by us; It is [this design on Thingiverse (thing:6172112)](https://www.thingiverse.com/thing:6172112) by **miyashimon**.
 - **da Vinci** is a trademark of Intuitive Surgical.
+
+
+
+**Disclaimer:**
+<sub><strong>About the files:</strong> Project files are linked and code files, but everything may not be perfect. Only one general code file is provided, and some parts may not be exact, as many files have been tweaked repeatedly and the project was developed across many devices. V2 will be fully documented.</sub>
  
 
 
